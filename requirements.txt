@@ -1,0 +1,12 @@
+# Python 3.11
+streamlit>=1.68  # pills, segmented_control, multiselect accept_new_options, dialog
+# versi minimum yang sudah diuji (create_agent + middleware, HITL per_call, context_schema)
+langchain>=1.5.2,<2
+langchain-core>=1.9.2,<2
+langchain-groq>=1.2.1,<2
+langgraph>=1.2.25,<2
+supabase>=2.25.0  # mendukung publishable key sb_publishable_...
+pydantic>=2.7
+python-dotenv>=1.0
+requests>=2.31
+pandas>=2.1

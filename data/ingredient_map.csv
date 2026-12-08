@@ -1,0 +1,151 @@
+nama,sinonim,nama_en,kategori,gram_per_pcs,gram_per_ml,alergen
+ayam,daging ayam|ayam potong|ayam negeri|ayam kampung|ayam broiler|chicken,chicken meat raw,protein,1000,,
+dada ayam,dada ayam fillet|fillet ayam|filet ayam|ayam fillet|chicken breast,chicken breast raw,protein,250,,
+paha ayam,paha atas ayam|paha bawah ayam|drumstick ayam|chicken thigh,chicken thigh raw,protein,120,,
+sayap ayam,chicken wing,chicken wing raw,protein,50,,
+ceker ayam,ceker|chicken feet,chicken feet raw,protein,30,,
+hati ayam,ati ayam|hati ampela|ati ampela|chicken liver,chicken liver raw,protein,40,,
+daging sapi,sapi|daging has|has dalam|has luar|sengkel|beef,beef round raw,protein,,,
+daging sapi giling,daging giling|daging cincang|ground beef|minced beef,ground beef raw,protein,,,
+iga sapi,iga|beef ribs,beef short ribs raw,protein,,,
+daging kambing,kambing|mutton|lamb,lamb raw,protein,,,
+ikan lele,lele|catfish,catfish raw,protein,200,,ikan
+ikan nila,nila|tilapia,tilapia raw,protein,300,,ikan
+ikan bandeng,bandeng|milkfish,milkfish raw,protein,300,,ikan
+ikan tongkol,tongkol|cakalang|tuna,tuna raw,protein,,,ikan
+ikan kembung,kembung|mackerel,mackerel raw,protein,150,,ikan
+ikan salmon,salmon|fillet salmon,salmon raw,protein,,,ikan
+ikan teri,teri|teri medan|teri nasi|ikan bilis|anchovy,anchovy raw,protein,,,ikan
+ikan gurame,gurame|gurami|gourami,carp raw,protein,600,,ikan
+ikan kakap,kakap|kakap merah|snapper,snapper raw,protein,,,ikan
+udang,udang kupas|udang segar|shrimp|prawn,shrimp raw,protein,15,,seafood
+cumi-cumi,cumi|cumi cumi|sotong|squid,squid raw,protein,80,,seafood
+kepiting,rajungan|crab,crab raw,protein,250,,seafood
+kerang hijau,kerang|kerang dara|clam|mussel,mussels raw,protein,15,,seafood
+telur ayam,telur|telur negeri|telur ayam ras|egg,egg whole raw,protein,55,,telur
+telur puyuh,quail egg,quail egg raw,protein,10,,telur
+telur bebek,duck egg,duck egg raw,protein,70,,telur
+tahu,tahu putih|tahu sutra|tahu kuning|tofu,tofu raw,protein,80,,kedelai
+tempe,tempeh,tempeh,protein,250,,kedelai
+kacang merah,red kidney bean|kidney bean,kidney beans raw,protein,,0.8,
+kacang hijau,mung bean,mung beans raw,protein,,0.85,
+kacang tanah,peanut|kacang goreng,peanuts raw,protein,,0.6,kacang_tanah
+kacang mete,mete|jambu mete|cashew,cashew nuts raw,protein,,0.6,kacang_pohon
+almond,kacang almond,almonds raw,protein,,0.6,kacang_pohon
+sosis,sosis ayam|sosis sapi|sausage,sausage,protein,25,,
+bakso sapi,bakso|pentol|meatball,beef meatballs,protein,15,,
+kornet,kornet sapi|corned beef,corned beef canned,protein,,,
+susu cair,susu|susu sapi|susu uht|susu full cream|milk,milk whole,protein,,1.03,susu
+keju cheddar,keju|cheese|cheddar,cheddar cheese,protein,,,susu
+yogurt,yoghurt|yogurt plain,yogurt plain whole milk,protein,,1.03,susu
+bayam,bayam hijau|spinach,spinach raw,sayur_buah,200,,
+kangkung,water spinach,water spinach raw,sayur_buah,250,,
+sawi hijau,sawi|caisim|choy sum|mustard greens,mustard greens raw,sayur_buah,250,,
+pakcoy,pak choy|bok choy|pokcoy,bok choy raw,sayur_buah,100,,
+kol,kubis|kol putih|cabbage,cabbage raw,sayur_buah,800,,
+wortel,carrot,carrots raw,sayur_buah,100,,
+tomat,tomat merah|tomato,tomatoes red raw,sayur_buah,100,,
+timun,mentimun|ketimun|cucumber,cucumber raw,sayur_buah,200,,
+terong,terung|terong ungu|eggplant,eggplant raw,sayur_buah,200,,
+buncis,green beans,green beans raw,sayur_buah,8,,
+kacang panjang,long beans|yardlong bean,yardlong beans raw,sayur_buah,10,,
+labu siam,chayote,chayote raw,sayur_buah,300,,
+brokoli,broccoli,broccoli raw,sayur_buah,300,,
+kembang kol,bunga kol|cauliflower,cauliflower raw,sayur_buah,500,,
+tauge,toge|kecambah|bean sprouts,mung bean sprouts raw,sayur_buah,,,
+jamur kancing,champignon|button mushroom,mushrooms white raw,sayur_buah,15,,
+jamur tiram,oyster mushroom,oyster mushrooms raw,sayur_buah,,,
+labu kuning,waluh|pumpkin,pumpkin raw,sayur_buah,,,
+nangka muda,gori|young jackfruit,jackfruit raw,sayur_buah,,,
+daun singkong,cassava leaves,cassava leaves raw,sayur_buah,200,,
+selada,daun selada|lettuce,lettuce raw,sayur_buah,250,,
+daun bawang,bawang daun|loncang|green onion|scallion,scallions raw,sayur_buah,15,,
+seledri,daun seledri|celery,celery raw,sayur_buah,10,,
+paprika,paprika merah|paprika hijau|bell pepper,red bell pepper raw,sayur_buah,150,,
+jeruk nipis,lime,limes raw,sayur_buah,40,,
+kelapa parut,kelapa|coconut,coconut meat raw,sayur_buah,400,,
+pisang,banana,bananas raw,sayur_buah,120,,
+apel,apple,apples raw,sayur_buah,180,,
+jeruk,jeruk manis|orange,oranges raw,sayur_buah,150,,
+mangga,mango,mangos raw,sayur_buah,300,,
+alpukat,avocado,avocados raw,sayur_buah,200,,
+nanas,pineapple,pineapple raw,sayur_buah,1000,,
+semangka,watermelon,watermelon raw,sayur_buah,,,
+beras,beras putih|rice,rice white long grain raw,karbohidrat,,0.85,
+nasi putih,nasi|cooked rice,rice white cooked,karbohidrat,,,
+beras merah,brown rice,rice brown long grain raw,karbohidrat,,0.85,
+kentang,potato,potatoes raw,karbohidrat,150,,
+ubi jalar,ubi|ketela rambat|sweet potato,sweet potato raw,karbohidrat,200,,
+singkong,ketela pohon|ubi kayu|cassava,cassava raw,karbohidrat,500,,
+jagung manis,jagung|corn,sweet corn yellow raw,karbohidrat,200,,
+tepung terigu,terigu|tepung|flour|all purpose flour,wheat flour white all purpose,karbohidrat,,0.53,gluten
+tepung beras,rice flour,rice flour white,karbohidrat,,0.6,
+tepung roti,tepung panir|panir|bread crumbs,bread crumbs dry,karbohidrat,,0.45,gluten
+tepung bumbu,tepung bumbu serbaguna|seasoned flour,wheat flour seasoned,karbohidrat,,0.55,gluten
+mie telur,mi telur|mie kering|egg noodles,egg noodles dry,karbohidrat,60,,gluten|telur
+mie instan,indomie|mi instan|instant noodles,instant noodles dry,karbohidrat,85,,gluten
+bihun,rice vermicelli,rice noodles dry,karbohidrat,,,
+soun,glass noodles|mung bean noodles,glass noodles dry,karbohidrat,,,
+kwetiau,kwetiau basah|flat rice noodles,rice noodles cooked,karbohidrat,,,
+spageti,spaghetti|pasta,spaghetti dry,karbohidrat,,,gluten
+makaroni,macaroni,macaroni dry,karbohidrat,,,gluten
+roti tawar,roti|bread|white bread,white bread,karbohidrat,25,,gluten
+oat,oatmeal|havermut|rolled oats,oats,karbohidrat,,0.4,gluten
+bawang merah,brambang|shallot,shallots raw,bumbu_rempah,8,,
+bawang putih,garlic,garlic raw,bumbu_rempah,4,,
+bawang bombay,bawang bombai|onion,onions raw,bumbu_rempah,150,,
+cabai merah,cabai merah besar|cabe merah|lombok merah|red chili,hot chili peppers red raw,bumbu_rempah,10,,
+cabai rawit,cabe rawit|rawit|bird eye chili,hot chili peppers raw,bumbu_rempah,2,,
+cabai keriting,cabe keriting|cabai merah keriting,hot chili peppers red raw,bumbu_rempah,5,,
+jahe,ginger,ginger root raw,bumbu_rempah,10,,
+kunyit,kunir|turmeric,turmeric ground,bumbu_rempah,10,,
+lengkuas,laos|galangal,galangal raw,bumbu_rempah,10,,
+kencur,aromatic ginger,ginger root raw,bumbu_rempah,5,,
+serai,sereh|batang serai|lemongrass,lemongrass raw,bumbu_rempah,15,,
+daun salam,salam|indonesian bay leaf|bay leaf,bay leaf,bumbu_rempah,0.5,,
+daun jeruk,daun jeruk purut|kaffir lime leaf,kaffir lime leaves,bumbu_rempah,0.5,,
+kemangi,daun kemangi|basil,basil fresh,bumbu_rempah,0.5,,
+kemiri,candlenut,candlenuts,bumbu_rempah,3,,kacang_pohon
+ketumbar,ketumbar bubuk|biji ketumbar|coriander,coriander seed,bumbu_rempah,,0.5,
+merica,lada|lada bubuk|merica bubuk|lada putih|lada hitam|pepper|black pepper,black pepper,bumbu_rempah,,0.5,
+jintan,jinten|cumin,cumin seed,bumbu_rempah,,0.5,
+pala,pala bubuk|nutmeg,nutmeg ground,bumbu_rempah,5,0.5,
+kayu manis,cinnamon,cinnamon ground,bumbu_rempah,3,0.5,
+cengkeh,clove spice,cloves ground,bumbu_rempah,0.1,0.5,
+bunga lawang,pekak|star anise,star anise,bumbu_rempah,0.5,,
+kapulaga,cardamom,cardamom,bumbu_rempah,0.3,,
+asam jawa,asem jawa|tamarind,tamarinds raw,bumbu_rempah,,,
+garam,garam dapur|garam halus|salt,salt table,bumbu_rempah,,1.2,
+gula pasir,gula|gula putih|sugar,sugar granulated,bumbu_rempah,,0.85,
+gula merah,gula jawa|gula aren|palm sugar,palm sugar,bumbu_rempah,50,0.9,
+kaldu bubuk,kaldu ayam bubuk|kaldu sapi bubuk|kaldu jamur|penyedap rasa|bouillon,chicken bouillon powder,bumbu_rempah,,0.6,
+msg,micin|vetsin|monosodium glutamate,monosodium glutamate,bumbu_rempah,,0.8,
+terasi,belacan|shrimp paste,shrimp paste,bumbu_rempah,5,,seafood
+bumbu kari bubuk,kari bubuk|curry powder,curry powder,bumbu_rempah,,0.45,
+cabai bubuk,bubuk cabai|chili powder,chili powder,bumbu_rempah,,0.45,
+wijen,biji wijen|sesame seed,sesame seeds,bumbu_rempah,,0.6,wijen
+kecap manis,sweet soy sauce,soy sauce,pelengkap_saus,,1.25,kedelai|gluten
+kecap asin,soy sauce|light soy sauce,soy sauce,pelengkap_saus,,1.15,kedelai|gluten
+saus tiram,oyster sauce,oyster sauce,pelengkap_saus,,1.2,seafood
+saus sambal,sambal botol|chili sauce,chili sauce,pelengkap_saus,,1.1,
+saus tomat,ketchup|tomato sauce,catsup,pelengkap_saus,,1.1,
+kecap ikan,fish sauce,fish sauce,pelengkap_saus,,1.2,ikan
+minyak goreng,minyak|minyak sawit|minyak sayur|cooking oil|vegetable oil,vegetable oil,pelengkap_saus,,0.92,
+minyak wijen,sesame oil,sesame oil,pelengkap_saus,,0.92,wijen
+minyak zaitun,olive oil,olive oil,pelengkap_saus,,0.91,
+santan,santan kental|santan cair|santan instan|coconut milk,coconut milk raw,pelengkap_saus,,1.0,
+mayones,mayonnaise|mayo,mayonnaise,pelengkap_saus,,0.95,telur
+cuka,cuka masak|vinegar,vinegar,pelengkap_saus,,1.0,
+mentega,butter,butter salted,pelengkap_saus,,0.91,susu
+margarin,margarine,margarine,pelengkap_saus,,0.91,
+susu kental manis,skm|sweetened condensed milk,sweetened condensed milk,pelengkap_saus,,1.3,susu
+krim kental,whipping cream|heavy cream|krim masak,heavy cream,pelengkap_saus,,1.0,susu
+tepung maizena,maizena|tepung jagung|cornstarch|corn starch,cornstarch,pelengkap_saus,,0.55,
+baking powder,soda kue|pengembang kue,baking powder,pelengkap_saus,,0.9,
+bawang goreng,fried shallots,fried shallots,pelengkap_saus,,0.3,
+kerupuk,kerupuk udang|crackers,shrimp crackers,pelengkap_saus,10,,
+selai kacang,peanut butter,peanut butter,pelengkap_saus,,1.0,kacang_tanah
+madu,honey,honey,pelengkap_saus,,1.42,
+cokelat bubuk,coklat bubuk|cocoa powder,cocoa powder,pelengkap_saus,,0.5,
+kaldu cair,kaldu ayam|kaldu sapi|stock|broth,chicken broth,pelengkap_saus,,1.0,
+air,air putih|air matang|water,water,pelengkap_saus,,1.0,
