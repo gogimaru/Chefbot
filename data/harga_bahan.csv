@@ -1,0 +1,138 @@
+nama,kategori,satuan,jumlah_per_satuan_harga,harga_rp,kemasan_beli,nama_kemasan,sumber,tanggal_update
+beras,karbohidrat,g,1000,15000,1000,,perkiraan pasar (manual),2026-12-01
+beras merah,karbohidrat,g,1000,22000,1000,,perkiraan pasar (manual),2026-12-01
+tepung terigu,karbohidrat,g,1000,13000,1000,,perkiraan pasar (manual),2026-12-01
+tepung beras,karbohidrat,g,500,9000,500,bungkus,perkiraan pasar (manual),2026-12-01
+tepung roti,karbohidrat,g,200,9000,200,bungkus,perkiraan pasar (manual),2026-12-01
+tepung bumbu,karbohidrat,g,220,9000,220,bungkus,perkiraan pasar (manual),2026-12-01
+mie telur,karbohidrat,g,200,8000,200,bungkus,perkiraan pasar (manual),2026-12-01
+mie instan,karbohidrat,pcs,1,3500,1,bungkus,perkiraan pasar (manual),2026-12-01
+bihun,karbohidrat,g,200,6500,200,bungkus,perkiraan pasar (manual),2026-12-01
+soun,karbohidrat,g,100,5000,100,bungkus,perkiraan pasar (manual),2026-12-01
+kwetiau,karbohidrat,g,500,10000,500,,perkiraan pasar (manual),2026-12-01
+spageti,karbohidrat,g,450,17000,450,bungkus,perkiraan pasar (manual),2026-12-01
+makaroni,karbohidrat,g,250,9000,250,bungkus,perkiraan pasar (manual),2026-12-01
+roti tawar,karbohidrat,g,400,18000,400,bungkus,perkiraan pasar (manual),2026-12-01
+kentang,karbohidrat,g,1000,20000,500,,perkiraan pasar (manual),2026-12-01
+ubi jalar,karbohidrat,g,1000,12000,500,,perkiraan pasar (manual),2026-12-01
+singkong,karbohidrat,g,1000,8000,1000,,perkiraan pasar (manual),2026-12-01
+jagung manis,karbohidrat,pcs,1,5000,1,buah,perkiraan pasar (manual),2026-12-01
+oat,karbohidrat,g,800,45000,800,kotak,perkiraan pasar (manual),2026-12-01
+ayam,protein,g,1000,38000,500,,perkiraan pasar (manual),2026-12-01
+dada ayam,protein,g,1000,50000,500,,perkiraan pasar (manual),2026-12-01
+paha ayam,protein,g,1000,42000,500,,perkiraan pasar (manual),2026-12-01
+sayap ayam,protein,g,1000,38000,500,,perkiraan pasar (manual),2026-12-01
+ceker ayam,protein,g,1000,25000,500,,perkiraan pasar (manual),2026-12-01
+hati ayam,protein,g,1000,32000,250,,perkiraan pasar (manual),2026-12-01
+daging sapi,protein,g,1000,135000,500,,perkiraan pasar (manual),2026-12-01
+daging sapi giling,protein,g,1000,130000,250,,perkiraan pasar (manual),2026-12-01
+iga sapi,protein,g,1000,120000,500,,perkiraan pasar (manual),2026-12-01
+daging kambing,protein,g,1000,140000,500,,perkiraan pasar (manual),2026-12-01
+telur ayam,protein,g,1000,30000,250,,perkiraan pasar (manual),2026-12-01
+telur puyuh,protein,pcs,10,7000,10,,perkiraan pasar (manual),2026-12-01
+telur bebek,protein,pcs,1,3500,1,butir,perkiraan pasar (manual),2026-12-01
+tahu,protein,pcs,1,1500,1,potong,perkiraan pasar (manual),2026-12-01
+tempe,protein,g,250,5000,250,papan,perkiraan pasar (manual),2026-12-01
+ikan lele,protein,g,1000,32000,500,,perkiraan pasar (manual),2026-12-01
+ikan nila,protein,g,1000,38000,500,,perkiraan pasar (manual),2026-12-01
+ikan bandeng,protein,g,1000,40000,500,,perkiraan pasar (manual),2026-12-01
+ikan tongkol,protein,g,1000,40000,500,,perkiraan pasar (manual),2026-12-01
+ikan kembung,protein,g,1000,45000,500,,perkiraan pasar (manual),2026-12-01
+ikan salmon,protein,g,1000,300000,250,,perkiraan pasar (manual),2026-12-01
+ikan teri,protein,g,100,15000,100,,perkiraan pasar (manual),2026-12-01
+ikan gurame,protein,g,1000,50000,500,,perkiraan pasar (manual),2026-12-01
+ikan kakap,protein,g,1000,70000,500,,perkiraan pasar (manual),2026-12-01
+udang,protein,g,1000,95000,250,,perkiraan pasar (manual),2026-12-01
+cumi-cumi,protein,g,1000,85000,250,,perkiraan pasar (manual),2026-12-01
+kepiting,protein,g,1000,110000,500,,perkiraan pasar (manual),2026-12-01
+kerang hijau,protein,g,1000,25000,500,,perkiraan pasar (manual),2026-12-01
+sosis,protein,g,500,30000,500,bungkus,perkiraan pasar (manual),2026-12-01
+bakso sapi,protein,g,500,35000,500,bungkus,perkiraan pasar (manual),2026-12-01
+kornet,protein,g,198,25000,198,kaleng,perkiraan pasar (manual),2026-12-01
+kacang merah,protein,g,1000,32000,250,,perkiraan pasar (manual),2026-12-01
+kacang hijau,protein,g,1000,25000,250,,perkiraan pasar (manual),2026-12-01
+kacang tanah,protein,g,1000,32000,250,,perkiraan pasar (manual),2026-12-01
+kacang mete,protein,g,1000,190000,100,,perkiraan pasar (manual),2026-12-01
+susu cair,protein,ml,1000,20000,1000,kotak,perkiraan pasar (manual),2026-12-01
+keju cheddar,protein,g,165,22000,165,blok,perkiraan pasar (manual),2026-12-01
+yogurt,protein,g,500,30000,500,,perkiraan pasar (manual),2026-12-01
+bayam,sayur_buah,pcs,1,4000,1,ikat,perkiraan pasar (manual),2026-12-01
+kangkung,sayur_buah,pcs,1,4000,1,ikat,perkiraan pasar (manual),2026-12-01
+sawi hijau,sayur_buah,pcs,1,4000,1,ikat,perkiraan pasar (manual),2026-12-01
+pakcoy,sayur_buah,g,250,5000,250,,perkiraan pasar (manual),2026-12-01
+kol,sayur_buah,g,1000,10000,500,,perkiraan pasar (manual),2026-12-01
+wortel,sayur_buah,g,1000,15000,250,,perkiraan pasar (manual),2026-12-01
+tomat,sayur_buah,g,1000,14000,250,,perkiraan pasar (manual),2026-12-01
+timun,sayur_buah,g,1000,10000,250,,perkiraan pasar (manual),2026-12-01
+terong,sayur_buah,g,1000,12000,250,,perkiraan pasar (manual),2026-12-01
+buncis,sayur_buah,g,1000,16000,250,,perkiraan pasar (manual),2026-12-01
+kacang panjang,sayur_buah,g,1000,15000,250,ikat,perkiraan pasar (manual),2026-12-01
+labu siam,sayur_buah,g,1000,8000,500,,perkiraan pasar (manual),2026-12-01
+brokoli,sayur_buah,g,1000,35000,250,,perkiraan pasar (manual),2026-12-01
+kembang kol,sayur_buah,g,1000,30000,500,,perkiraan pasar (manual),2026-12-01
+tauge,sayur_buah,g,1000,12000,250,,perkiraan pasar (manual),2026-12-01
+jamur kancing,sayur_buah,g,200,15000,200,bungkus,perkiraan pasar (manual),2026-12-01
+jamur tiram,sayur_buah,g,1000,30000,250,,perkiraan pasar (manual),2026-12-01
+labu kuning,sayur_buah,g,1000,12000,500,,perkiraan pasar (manual),2026-12-01
+nangka muda,sayur_buah,g,1000,15000,500,,perkiraan pasar (manual),2026-12-01
+daun singkong,sayur_buah,pcs,1,4000,1,ikat,perkiraan pasar (manual),2026-12-01
+selada,sayur_buah,g,250,8000,250,,perkiraan pasar (manual),2026-12-01
+daun bawang,sayur_buah,g,100,3000,100,ikat,perkiraan pasar (manual),2026-12-01
+seledri,sayur_buah,g,50,2000,50,ikat,perkiraan pasar (manual),2026-12-01
+paprika,sayur_buah,g,1000,65000,250,,perkiraan pasar (manual),2026-12-01
+jeruk nipis,sayur_buah,g,1000,20000,250,,perkiraan pasar (manual),2026-12-01
+kelapa parut,sayur_buah,g,400,15000,200,,perkiraan pasar (manual),2026-12-01
+pisang,sayur_buah,g,1000,18000,1000,sisir,perkiraan pasar (manual),2026-12-01
+apel,sayur_buah,g,1000,35000,500,,perkiraan pasar (manual),2026-12-01
+jeruk,sayur_buah,g,1000,28000,1000,,perkiraan pasar (manual),2026-12-01
+mangga,sayur_buah,g,1000,25000,1000,,perkiraan pasar (manual),2026-12-01
+alpukat,sayur_buah,g,1000,30000,500,,perkiraan pasar (manual),2026-12-01
+nanas,sayur_buah,pcs,1,12000,1,buah,perkiraan pasar (manual),2026-12-01
+bawang merah,bumbu_rempah,g,1000,40000,250,,perkiraan pasar (manual),2026-12-01
+bawang putih,bumbu_rempah,g,1000,38000,250,,perkiraan pasar (manual),2026-12-01
+bawang bombay,bumbu_rempah,g,1000,30000,250,,perkiraan pasar (manual),2026-12-01
+cabai merah,bumbu_rempah,g,1000,50000,100,,perkiraan pasar (manual),2026-12-01
+cabai rawit,bumbu_rempah,g,1000,60000,100,,perkiraan pasar (manual),2026-12-01
+cabai keriting,bumbu_rempah,g,1000,50000,100,,perkiraan pasar (manual),2026-12-01
+jahe,bumbu_rempah,g,1000,25000,100,,perkiraan pasar (manual),2026-12-01
+kunyit,bumbu_rempah,g,1000,20000,100,,perkiraan pasar (manual),2026-12-01
+lengkuas,bumbu_rempah,g,1000,15000,100,,perkiraan pasar (manual),2026-12-01
+kencur,bumbu_rempah,g,1000,30000,100,,perkiraan pasar (manual),2026-12-01
+serai,bumbu_rempah,pcs,5,3000,5,ikat,perkiraan pasar (manual),2026-12-01
+daun salam,bumbu_rempah,pcs,20,2000,20,ikat,perkiraan pasar (manual),2026-12-01
+daun jeruk,bumbu_rempah,pcs,20,2000,20,ikat,perkiraan pasar (manual),2026-12-01
+kemangi,bumbu_rempah,g,50,2000,50,ikat,perkiraan pasar (manual),2026-12-01
+kemiri,bumbu_rempah,g,1000,60000,100,,perkiraan pasar (manual),2026-12-01
+ketumbar,bumbu_rempah,g,100,5000,50,bungkus,perkiraan pasar (manual),2026-12-01
+merica,bumbu_rempah,g,100,15000,50,bungkus,perkiraan pasar (manual),2026-12-01
+jintan,bumbu_rempah,g,100,10000,50,bungkus,perkiraan pasar (manual),2026-12-01
+pala,bumbu_rempah,g,100,25000,50,bungkus,perkiraan pasar (manual),2026-12-01
+kayu manis,bumbu_rempah,g,100,8000,50,bungkus,perkiraan pasar (manual),2026-12-01
+cengkeh,bumbu_rempah,g,100,20000,50,bungkus,perkiraan pasar (manual),2026-12-01
+bunga lawang,bumbu_rempah,g,100,15000,50,bungkus,perkiraan pasar (manual),2026-12-01
+asam jawa,bumbu_rempah,g,250,7000,250,bungkus,perkiraan pasar (manual),2026-12-01
+garam,bumbu_rempah,g,250,3000,250,bungkus,perkiraan pasar (manual),2026-12-01
+gula pasir,bumbu_rempah,g,1000,18000,1000,,perkiraan pasar (manual),2026-12-01
+gula merah,bumbu_rempah,g,1000,25000,250,,perkiraan pasar (manual),2026-12-01
+kaldu bubuk,bumbu_rempah,g,100,6000,100,bungkus,perkiraan pasar (manual),2026-12-01
+terasi,bumbu_rempah,g,100,8000,100,bungkus,perkiraan pasar (manual),2026-12-01
+bumbu kari bubuk,bumbu_rempah,g,100,12000,100,bungkus,perkiraan pasar (manual),2026-12-01
+wijen,bumbu_rempah,g,100,8000,100,bungkus,perkiraan pasar (manual),2026-12-01
+kecap manis,pelengkap_saus,ml,550,24000,200,bungkus,perkiraan pasar (manual),2026-12-01
+kecap asin,pelengkap_saus,ml,133,7000,133,botol,perkiraan pasar (manual),2026-12-01
+saus tiram,pelengkap_saus,ml,133,9000,133,botol,perkiraan pasar (manual),2026-12-01
+saus sambal,pelengkap_saus,ml,335,12000,200,botol,perkiraan pasar (manual),2026-12-01
+saus tomat,pelengkap_saus,ml,335,11000,200,botol,perkiraan pasar (manual),2026-12-01
+kecap ikan,pelengkap_saus,ml,200,10000,200,botol,perkiraan pasar (manual),2026-12-01
+minyak goreng,pelengkap_saus,ml,1000,18000,1000,,perkiraan pasar (manual),2026-12-01
+minyak wijen,pelengkap_saus,ml,150,20000,150,botol,perkiraan pasar (manual),2026-12-01
+minyak zaitun,pelengkap_saus,ml,250,50000,250,botol,perkiraan pasar (manual),2026-12-01
+santan,pelengkap_saus,ml,200,8000,200,kotak,perkiraan pasar (manual),2026-12-01
+mayones,pelengkap_saus,g,200,12000,200,bungkus,perkiraan pasar (manual),2026-12-01
+cuka,pelengkap_saus,ml,150,4000,150,botol,perkiraan pasar (manual),2026-12-01
+mentega,pelengkap_saus,g,227,45000,200,blok,perkiraan pasar (manual),2026-12-01
+margarin,pelengkap_saus,g,200,10000,200,bungkus,perkiraan pasar (manual),2026-12-01
+susu kental manis,pelengkap_saus,g,370,13000,370,kaleng,perkiraan pasar (manual),2026-12-01
+tepung maizena,pelengkap_saus,g,150,6000,150,bungkus,perkiraan pasar (manual),2026-12-01
+bawang goreng,pelengkap_saus,g,100,12000,100,bungkus,perkiraan pasar (manual),2026-12-01
+madu,pelengkap_saus,g,250,40000,250,botol,perkiraan pasar (manual),2026-12-01
