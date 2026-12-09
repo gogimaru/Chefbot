@@ -182,7 +182,6 @@ Tidak perlu diisi apa pun. `DEMO_KEY` USDA punya kuota kecil per IP. Hasil looku
 ## 4. Menjalankan aplikasi
 
 ```bash
-cd smart_kitchen
 python3.11 -m venv .venv
 # Windows: .venv\Scripts\activate
 source .venv/bin/activate
