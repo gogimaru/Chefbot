@@ -16,7 +16,7 @@ logger = logging.getLogger(__name__)
 
 DEFAULTS = {
     "gi_porsi": 2,
-    "gi_mode": MODE_PANTRY,
+    "gi_mode": MODE_BELANJA,
     "gi_cuisine": "Bebas",
     "gi_waktu": 45,
     "gi_kesulitan": "mudah",
